@@ -44,4 +44,4 @@ Rename the repository to `<username>.github.io` and enable GitHub Pages in the r
 
 The repository must be public.
 
-Push your changes to the `master` branch and GitHub will take care of the rest.
+Push your changes to the `master` branch and GitHub 
